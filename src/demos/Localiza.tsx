@@ -1,6 +1,5 @@
 import { ArrowLeft, Car, Check, Eye, FileText, Home, Mail, MessageCircle, Phone, Search, Users } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Logo } from "../lib/pecas";
 import type { PropsDemo } from "../lib/produtos";
 import { esperar } from "../lib/voz";
 
@@ -58,7 +57,7 @@ export function Localiza({ feito }: PropsDemo) {
 
   return (
     <div className="lo">
-      <header className="lo-topo"><span aria-label="Órbo Localiza"><Logo /><strong aria-hidden>Localiza</strong></span>{vista !== "busca" && <button type="button" onClick={() => setVista("busca")}><Search size={16} aria-hidden />Nova consulta</button>}</header>
+      <header className="lo-topo"><span><img src="/img/localiza.svg" alt="" width={34} height={34} /><strong>Órbo Localiza</strong></span>{vista !== "busca" && <button type="button" onClick={() => setVista("busca")}><Search size={16} aria-hidden />Nova consulta</button>}</header>
 
       {vista === "busca" && <div className="lo-busca">
         <h4>O que vamos localizar?</h4>

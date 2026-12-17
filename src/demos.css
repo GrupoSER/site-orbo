@@ -268,8 +268,8 @@
 .lo { background: #f3f6fb; min-height: 600px; --marca: #2350a5; }
 .lo-topo { display: flex; align-items: center; gap: 10px; padding: 12px 24px; background: #111f39; color: #fff; min-height: 62px; }
 .lo-topo span { display: flex; align-items: center; gap: 10px; }
-.lo-topo span svg { height: 25px; width: auto; }
-.lo-topo span strong { font-weight: 500; font-size: 1.15rem; line-height: 1; padding-top: 6px; color: #8fd8ff; }
+.lo-topo span img { width: 34px; height: 34px; }
+.lo-topo span strong { font-weight: 600; font-size: 1.15rem; line-height: 1; }
 .lo-topo button { margin-left: auto; display: inline-flex; align-items: center; gap: 7px; min-height: 38px; padding: 6px 14px; border: 1.5px solid #8494b8; border-radius: 10px; font-weight: 600; }
 .lo-busca { max-width: 660px; margin: 0 auto; padding: 64px 24px; }
 .lo-busca h4 { font-size: 1.9rem; }

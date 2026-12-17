@@ -58,8 +58,8 @@ export const PRODUTOS: Produto[] = [
     nome: "Órbo Localiza",
     oque: "Localização de pessoas e herdeiros",
     frase: "Comece por um número de processo ou um CPF. O Localiza encontra as partes, os contatos e, quando a pessoa faleceu, os possíveis herdeiros.",
-    icone: "/img/orbo.svg",
-    orbo: "Localiza",
+    icone: "/img/localiza.svg",
+    site: { url: "https://localiza.orbo.com.br/", rotulo: "localiza.orbo.com.br" },
     tarefas: [
       { id: "consultar", texto: "Clique em Consultar" },
       { id: "herdeiros", texto: "Abra quem faleceu e veja os herdeiros" },

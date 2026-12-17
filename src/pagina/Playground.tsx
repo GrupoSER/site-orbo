@@ -91,7 +91,10 @@ export function Playground({ atual, modo, rodada, feitos, abrir, feito }: Props)
         </div>
 
         <div className="play-pe">
-          <Whats className="botao botao-claro" dados={{ produto: atual }} texto={`Oi! Testei a demonstração do ${p.nome} no site da Órbo e quero saber mais.`}>Quero o {p.nome} na minha empresa</Whats>
+          {/* Produto com site próprio leva para o site; sem site, a conversa é no WhatsApp. */}
+          {p.site
+            ? <a className="botao botao-claro" href={p.site.url} target="_blank" rel="noreferrer">Quero o {p.nome} na minha empresa</a>
+            : <Whats className="botao botao-claro" dados={{ produto: atual }} texto={`Oi! Testei a demonstração do ${p.nome} no site da Órbo e quero saber mais.`}>Quero o {p.nome} na minha empresa</Whats>}
         </div>
       </div>
     </section>
