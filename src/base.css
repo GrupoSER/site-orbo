@@ -227,9 +227,10 @@ h2 { font-size: clamp(1.85rem, 3.9vw, 3.1rem); }
 .sm-bloco h4 { display: flex; align-items: center; gap: 7px; font-size: .92rem; font-weight: 600; color: var(--azul); margin-bottom: 11px; }
 .sm-linhas li { display: flex; justify-content: space-between; gap: 14px; padding: 8px 0; border-top: 1px solid var(--linha); }
 .sm-linhas span { color: var(--apoio); text-align: right; }
-.sm-numeros { display: flex; gap: 20px; }
+.sm-numeros { display: flex; gap: 18px; }
+.sm-numeros p { min-width: 0; }
 .sm-numeros p { font-size: .87rem; color: var(--apoio); }
-.sm-numeros strong { display: block; font-size: 1.45rem; line-height: 1.2; color: var(--tinta); font-variant-numeric: tabular-nums; }
+.sm-numeros strong { display: block; font-size: clamp(1.15rem, 1.7vw, 1.45rem); white-space: nowrap; line-height: 1.2; color: var(--tinta); font-variant-numeric: tabular-nums; }
 .sm-semana { display: flex; gap: 10px; align-items: end; height: 66px; }
 .sm-semana span { flex: 1; display: flex; flex-direction: column-reverse; align-items: center; gap: 4px; font-size: .8rem; color: var(--apoio); }
 .sm-semana i { width: 100%; background: #a5b8d6; border-radius: 4px; }

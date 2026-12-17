@@ -49,7 +49,7 @@ Há dois caminhos, e só um deve ser usado, para não contar em dobro:
 | `corrida_ai_first` | Roda a comparação AI First | |
 | `certificacao_teste` | Marca o primeiro critério do teste | |
 | `sob_medida_inicio` | Mexe pela primeira vez no "Monte o seu" | |
-| `sob_medida_area` | Escolhe uma área | `area` |
+| `sob_medida_area` | Escolhe uma área do Direito | `area` |
 | `filtro_publicacoes` | Usa os filtros de publicações | |
 | `erro_site` | Uma falha no código do próprio site | `arquivo`, `linha` |
 
